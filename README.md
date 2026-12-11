@@ -121,8 +121,8 @@ class ShahdAmr:
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=shahdm-amr&show_icons=true&hide_border=true&border_radius=10&bg_color=0B1220&title_color=2DD4BF&icon_color=14B8A6&text_color=CBD5E1" alt="GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahdm-amr&layout=compact&hide_border=true&border_radius=10&bg_color=0B1220&title_color=2DD4BF&text_color=CBD5E1" alt="Top languages" />
+<img height="175" src="https://raw.githubusercontent.com/shahdm-amr/shahdm-amr/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="175" src="https://raw.githubusercontent.com/shahdm-amr/shahdm-amr/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
 
 <br/>
 
