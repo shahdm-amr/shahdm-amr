@@ -130,7 +130,6 @@ class ShahdAmr:
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahdm-amr&bg_color=0B1220&color=2DD4BF&line=14B8A6&point=F8FAFC&area=true&area_color=14B8A6&hide_border=true&title=Contribution+Activity" alt="Contribution activity graph" width="95%" />
 
 </div>
 
